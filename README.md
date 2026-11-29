@@ -33,3 +33,5 @@ student_performance_evaluator.py: [Student Performance Evaluator](q2/student_per
 programming_exercises1.py: [Programming Exercises 1](q2/programming_exercises1.py)
 
 programming_exercises2.py: [Programming Exercises 2](q2/programming_exercises2.py)
+
+programming_exercises3.py: [Programming Exercises 3](q2/programming_exercises2.py)
